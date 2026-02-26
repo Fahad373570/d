@@ -1,0 +1,116 @@
+/* General Reset */
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+    font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+}
+
+body {
+    background-color: #e3f2fd; /* Light blue background from image */
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    height: 100vh;
+}
+
+.card {
+    width: 400px;
+    height: 250px;
+    background: #000;
+    /* Creating the wavy texture effect */
+    background-image: repeating-radial-gradient(circle at 100% 100%, 
+                      rgba(255,255,255,0.05) 0px, 
+                      rgba(255,255,255,0.05) 2px, 
+                      transparent 4px, 
+                      transparent 10px);
+    border-radius: 25px;
+    padding: 30px;
+    color: white;
+    box-shadow: 0 20px 40px rgba(0,0,0,0.3);
+    position: relative;
+    overflow: hidden;
+}
+
+/* Mastercard Logo */
+.top-row {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    margin-bottom: 30px;
+}
+
+.brand {
+    display: flex;
+    align-items: center;
+    gap: 12px;
+}
+
+.mastercard-logo {
+    display: flex;
+}
+
+.red-circle, .orange-circle {
+    width: 30px;
+    height: 30px;
+    border-radius: 50%;
+}
+
+.red-circle {
+    background-color: #eb001b;
+    z-index: 1;
+}
+
+.orange-circle {
+    background-color: #f79e1b;
+    margin-left: -15px; /* Overlap */
+    opacity: 0.9;
+}
+
+.brand-name {
+    font-size: 1.1rem;
+    font-weight: 500;
+}
+
+/* Golden Chip */
+.chip {
+    width: 50px;
+    height: 40px;
+    background: linear-gradient(135deg, #f5d17c 0%, #b88a44 100%);
+    border-radius: 8px;
+    position: relative;
+}
+
+/* Text Styling */
+.label {
+    font-size: 0.7rem;
+    opacity: 0.8;
+    margin-bottom: 5px;
+    font-weight: 300;
+}
+
+.number-section {
+    margin-bottom: 25px;
+}
+
+.card-number {
+    font-size: 1.5rem;
+    letter-spacing: 2px;
+    word-spacing: 5px;
+}
+
+.bottom-row {
+    display: flex;
+    justify-content: space-between;
+    align-items: flex-end;
+}
+
+.name {
+    font-size: 1.1rem;
+    font-weight: 400;
+}
+
+.expiry {
+    font-size: 1.1rem;
+    text-align: right;
+}
